@@ -105,4 +105,5 @@ for i in values:
 
 # 🌈 Footer
 st.markdown("---")
-st.caption("✨ Built with ❤️ using Streamlit")
+# st.caption("✨ Built with ❤️ using Stream)
+
